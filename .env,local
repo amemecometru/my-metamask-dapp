@@ -1,0 +1,9 @@
+#  Update the addresses in frontend/src/lib/constants.ts
+#  Deploy your own staking contract or modify Staking.sol
+#  Rebrand colors and text in StakingDashboard.tsx
+#  Monetization Ideas
+#  Offer as a freelance service for token launches ($800–$4,000 per project)
+#  Sell as a white-label template on Gumroad
+#  Add a small protocol fee in the contract for your own token
+#  License
+#  MIT
